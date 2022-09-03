@@ -12,4 +12,4 @@ https://edupala.com/when-and-how-to-use-react-context-api/
 
 
 ## NavBar
-![image](https://user-images.githubusercontent.com/17373050/188255824-f8dc02e2-15a4-4efe-8f46-151eff989eeb.png)
+![image](https://user-images.githubusercontent.com/17373050/188255835-1c9c91b0-434e-4f07-9530-82f147b01909.png)

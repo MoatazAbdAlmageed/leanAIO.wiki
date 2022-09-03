@@ -4,12 +4,12 @@ https://edupala.com/wp-content/uploads/2022/04/react-context-diagram.png
 https://edupala.com/when-and-how-to-use-react-context-api/
 
 
-## APP
+-  APP
 ![image](https://user-images.githubusercontent.com/17373050/188255794-2782955c-0cfb-4abd-8cb0-0689db4881b8.png)
 
-##
+- Context
 ![image](https://user-images.githubusercontent.com/17373050/188255764-895ca54f-dded-4082-b606-989b129eb64e.png)
 
 
-## NavBar
+- NavBar
 ![image](https://user-images.githubusercontent.com/17373050/188255835-1c9c91b0-434e-4f07-9530-82f147b01909.png)

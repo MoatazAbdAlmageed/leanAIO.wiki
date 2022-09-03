@@ -3,4 +3,9 @@ https://reactjs.org/docs/context.html
 https://edupala.com/wp-content/uploads/2022/04/react-context-diagram.png
 https://edupala.com/when-and-how-to-use-react-context-api/
 
-![image](https://user-images.githubusercontent.com/17373050/188255712-be8607a3-2756-4404-91dd-ab2ff3507a2a.png)
+
+## APP
+![image](https://user-images.githubusercontent.com/17373050/188255794-2782955c-0cfb-4abd-8cb0-0689db4881b8.png)
+
+
+![image](https://user-images.githubusercontent.com/17373050/188255764-895ca54f-dded-4082-b606-989b129eb64e.png)

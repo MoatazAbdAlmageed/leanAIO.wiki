@@ -1,11 +1,2 @@
 # Vids
 - [ ] https://www.youtube.com/watch?v=_acTkPlfAbU&ab_channel=EhabFayez
-- [ ] Mercury
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
-- [ ] Jupiter
-- [ ] Saturn
-- [ ] Uranus
-- [ ] Neptune
-- [ ] Comet Haley

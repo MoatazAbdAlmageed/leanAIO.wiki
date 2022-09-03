@@ -26,7 +26,6 @@ https://edupala.com/when-and-how-to-use-react-context-api/
 
 
 # Hooks
-## setState
 ## useState
 ## useeffect
 ## useContext

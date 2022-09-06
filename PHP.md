@@ -1,1 +1,1 @@
-# Sec Theater https://www.youtube.com/c/SecTheater/playlists
+# [SecTheater](https://www.youtube.com/c/SecTheater/playlists)

@@ -7,4 +7,4 @@ we will build a small MVC framework
 - Validation
 - Render views
 - Models
-
+after finalizing the course you can contribute to it!

@@ -12,4 +12,6 @@ after finalizing the course you can contribute to it!
 
 
 # Discover PHP 8 new features in Arabic
+- mixed type
+- you can set access modifiers in the constructor 
 ![image](https://user-images.githubusercontent.com/17373050/189067852-309ba398-4c77-4f10-ae2f-73cf2234183b.png)

@@ -9,3 +9,7 @@ we will build a small MVC framework
 - Render views
 - Models
 after finalizing the course you can contribute to it!
+
+
+# Discover PHP 8 new features in Arabic
+![image](https://user-images.githubusercontent.com/17373050/189067852-309ba398-4c77-4f10-ae2f-73cf2234183b.png)
